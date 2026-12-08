@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:14:22.716Z",
+  "generatedAt": "2026-12-08T22:01:11.204Z",
   "source": "smartsheet",
   "sheetName": "Master/Gantt",
   "tasks": [
@@ -70,17 +70,6 @@
       "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=573103761194884"
     },
     {
-      "id": "7328503202250628",
-      "name": "Quote 05-26",
-      "vessel": "",
-      "plannedStart": "",
-      "plannedEnd": "",
-      "actualStart": "",
-      "actualEnd": "",
-      "status": "",
-      "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=7328503202250628"
-    },
-    {
       "id": "6202603295408004",
       "name": "Quote 07-26",
       "vessel": "",
@@ -101,17 +90,6 @@
       "actualEnd": "2026-07-31",
       "status": "Completed",
       "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=3950803481722756"
-    },
-    {
-      "id": "8454403109093252",
-      "name": "CHS_RFP_2026_F2915-261148",
-      "vessel": "",
-      "plannedStart": "2026-09-01",
-      "plannedEnd": "2026-10-21",
-      "actualStart": "",
-      "actualEnd": "",
-      "status": "",
-      "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=8454403109093252"
     },
     {
       "id": "5009651381305220",
@@ -145,17 +123,6 @@
       "actualEnd": "",
       "status": "Not Started",
       "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=2321761591885700"
-    },
-    {
-      "id": "4543645884612484",
-      "name": "Quote 11-26",
-      "vessel": "",
-      "plannedStart": "2026-12-21",
-      "plannedEnd": "2027-03-16",
-      "actualStart": "",
-      "actualEnd": "",
-      "status": "Not Started",
-      "link": "https://app.smartsheet.com/sheets/67G5vjM6wpCHgx3528C9mfxgG7v6g8g3pJ7jx4c1?rowId=4543645884612484"
     },
     {
       "id": "3222358147202948",
